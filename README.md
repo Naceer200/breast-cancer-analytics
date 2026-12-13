@@ -19,8 +19,5 @@ Interactive exploratory analysis of the Wisconsin Diagnostic Breast Cancer datas
 Wolberg, W., Mangasarian, O., Street, N., & Street, W. (1995). *Breast Cancer Wisconsin (Diagnostic)*. UCI Machine Learning Repository. https://doi.org/10.24432/C5DW2B
 Bundled CSV exported from `sklearn.datasets.load_breast_cancer`, a copy of the UCI data. Numeric identifiers were replaced by sequential display IDs; 30 features and diagnosis retained. UCI lists the dataset under CC BY 4.0. No missing values in the bundled copy.
 
-# Publish
-Create a public GitHub repository and upload `app.R`, `README.md`, `.gitignore`, and `data/wdbc.csv` preserving the directory structure. For hosting, create a shinyapps.io account, copy the private rsconnect setup command from the account's Tokens page into your local R console (never commit credentials), then run `rsconnect::deployApp(appDir = ".", appName = "breast-cancer-analytics")` from this directory. Copy the resulting public URL. Alternatively, connect the repository to Posit Connect Cloud following its R Shiny instructions.
-
 # Links
 Live app: (http://naceer.shinyapps.io/breast-cancer-analytics).
