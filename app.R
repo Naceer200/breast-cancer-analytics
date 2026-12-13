@@ -4,7 +4,17 @@
 library(shiny)
 library(ggplot2)
 
-cases <- read.csv('data/wdbc.csv', stringsAsFactors = FALSE, check.names = FALSE)
+data_path <- if (file.exists("data/wdbc.csv")) {
+  "data/wdbc.csv"
+} else {
+  "wdbc.csv"
+}
+
+cases <- read.csv(
+  data_path,
+  stringsAsFactors = FALSE,
+  check.names = FALSE
+)
 cases$diagnosis <- factor(cases$diagnosis, levels = c('Benign','Malignant'))
 features <- setdiff(names(cases), c('sample_id','diagnosis'))
 stopifnot(nrow(cases) == 569, length(features) == 30, !anyNA(cases))
