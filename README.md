@@ -23,5 +23,4 @@ Bundled CSV exported from `sklearn.datasets.load_breast_cancer`, a copy of the U
 Create a public GitHub repository and upload `app.R`, `README.md`, `.gitignore`, and `data/wdbc.csv` preserving the directory structure. For hosting, create a shinyapps.io account, copy the private rsconnect setup command from the account's Tokens page into your local R console (never commit credentials), then run `rsconnect::deployApp(appDir = ".", appName = "breast-cancer-analytics")` from this directory. Copy the resulting public URL. Alternatively, connect the repository to Posit Connect Cloud following its R Shiny instructions.
 
 # Links
-- Repository: add the actual GitHub URL after upload.
-- Live app: add the actual hosting URL after deployment.
+Live app: (http://naceer.shinyapps.io/breast-cancer-analytics).
